@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Self Growth Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to Self Growth Hub</h1>
+    <p>Your AI-powered companion for books, confidence, and communication</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#discussion">AI Discussions</a></li>
+      <li><a href="#training">Micro-Response Training</a></li>
+      <li><a href="#pronunciation">Pronunciation Reminders</a></li>
+      <li><a href="#books">Book Corner</a></li>
+      <li><a href="#profile">Your Profile</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="discussion">
+      <h2>Virtual AI Discussions</h2>
+      <p>Talk freely with AI and get feedback on your communication.</p>
+    </section>
+
+    <section id="training">
+      <h2>Micro-Response Training</h2>
+      <p>Learn short fillers to keep your speech flowing smoothly.</p>
+    </section>
+
+    <section id="pronunciation">
+      <h2>Pronunciation Reminders</h2>
+      <p>Practice tricky words with AI prompts.</p>
+    </section>
+
+    <section id="books">
+      <h2>Book Corner</h2>
+      <p>Personalized book recommendations for growth and learning.</p>
+    </section>
+
+    <section id="profile">
+      <h2>Your Profile</h2>
+      <p>Survey results, hobbies, passions, and tracked progress.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Self Growth Hub</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
